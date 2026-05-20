@@ -1,26 +1,310 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  /* shadcn token mappings */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  /* Numiz custom tokens */
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-gold-dark: var(--gold-dark);
+  --color-gold-muted: var(--gold-muted);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-rarity-common: var(--rarity-common);
+  --color-rarity-uncommon: var(--rarity-uncommon);
+  --color-rarity-rare: var(--rarity-rare);
+  --color-rarity-very-rare: var(--rarity-very-rare);
+  --color-rarity-extremely-rare: var(--rarity-extremely-rare);
+
+  /* Font */
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+
+  /* Radius */
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* Animations */
+  --animate-shimmer: shimmer 2s linear infinite;
+  --animate-pulse-gold: pulse-gold 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-spin-slow: spin 3s linear infinite;
+  --animate-count-up: count-up 1.5s ease-out forwards;
+
+  @keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+  }
+  @keyframes pulse-gold {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4); }
+    50% { box-shadow: 0 0 0 8px rgba(212, 175, 55, 0); }
+  }
+  @keyframes scan-line {
+    0% { top: 0; }
+    100% { top: 100%; }
+  }
+  @keyframes fade-in-up {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Force dark mode always */
+:root {
+  color-scheme: dark;
+
+  /* Core backgrounds */
+  --background: #0a0a0f;
+  --surface: #141419;
+  --surface-elevated: #1a1a22;
+
+  /* Borders */
+  --border: #1e1e2a;
+  --input: #1e1e2a;
+  --ring: #d4af3760;
+
+  /* shadcn semantic tokens mapped to our palette */
+  --foreground: #f0f0f5;
+  --card: #141419;
+  --card-foreground: #f0f0f5;
+  --popover: #1a1a22;
+  --popover-foreground: #f0f0f5;
+
+  /* Primary = gold */
+  --primary: #d4af37;
+  --primary-foreground: #0a0a0f;
+
+  /* Secondary */
+  --secondary: #1e1e2a;
+  --secondary-foreground: #f0f0f5;
+
+  /* Muted */
+  --muted: #1a1a22;
+  --muted-foreground: #8888a0;
+
+  /* Accent */
+  --accent: #1e1e2a;
+  --accent-foreground: #f0f0f5;
+
+  /* Destructive */
+  --destructive: #ef4444;
+
+  /* Radius */
+  --radius: 0.75rem;
+
+  /* Charts */
+  --chart-1: #d4af37;
+  --chart-2: #3b82f6;
+  --chart-3: #22c55e;
+  --chart-4: #a855f7;
+  --chart-5: #f97316;
+
+  /* Sidebar */
+  --sidebar: #0f0f14;
+  --sidebar-foreground: #f0f0f5;
+  --sidebar-primary: #d4af37;
+  --sidebar-primary-foreground: #0a0a0f;
+  --sidebar-accent: #1e1e2a;
+  --sidebar-accent-foreground: #f0f0f5;
+  --sidebar-border: #1e1e2a;
+  --sidebar-ring: #d4af3760;
+
+  /* Numiz custom tokens */
+  --gold: #d4af37;
+  --gold-light: #e8c84a;
+  --gold-dark: #b8941f;
+  --gold-muted: rgba(212, 175, 55, 0.12);
+  --text-primary: #f0f0f5;
+  --text-secondary: #8888a0;
+  --text-muted: #4a4a60;
+
+  /* Rarity colors */
+  --rarity-common: #6b7280;
+  --rarity-uncommon: #22c55e;
+  --rarity-rare: #3b82f6;
+  --rarity-very-rare: #a855f7;
+  --rarity-extremely-rare: #ef4444;
+}
+
+/* Dark variant support (class-based, always dark) */
+.dark {
+  --background: #0a0a0f;
+  --surface: #141419;
+  --surface-elevated: #1a1a22;
+  --border: #1e1e2a;
+  --foreground: #f0f0f5;
+  --card: #141419;
+  --card-foreground: #f0f0f5;
+  --popover: #1a1a22;
+  --popover-foreground: #f0f0f5;
+  --primary: #d4af37;
+  --primary-foreground: #0a0a0f;
+  --secondary: #1e1e2a;
+  --secondary-foreground: #f0f0f5;
+  --muted: #1a1a22;
+  --muted-foreground: #8888a0;
+  --accent: #1e1e2a;
+  --accent-foreground: #f0f0f5;
+  --destructive: #ef4444;
+  --ring: #d4af3760;
+  --input: #1e1e2a;
+  --sidebar: #0f0f14;
+  --sidebar-foreground: #f0f0f5;
+  --sidebar-primary: #d4af37;
+  --sidebar-primary-foreground: #0a0a0f;
+  --sidebar-accent: #1e1e2a;
+  --sidebar-accent-foreground: #f0f0f5;
+  --sidebar-border: #1e1e2a;
+  --sidebar-ring: #d4af3760;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    box-sizing: border-box;
+  }
+
+  html {
+    @apply font-sans;
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    background-color: #0a0a0f;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0a0a0f;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1e1e2a;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #d4af3780;
+  }
+
+  /* Selection */
+  ::selection {
+    background-color: rgba(212, 175, 55, 0.25);
+    color: #f0f0f5;
+  }
+
+  /* Tabular numbers for values */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Dialog animations */
+@keyframes dialog-content-show {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -48%) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@keyframes dialog-content-hide {
+  from {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translate(-50%, -48%) scale(0.96);
+  }
+}
+
+@keyframes overlay-show {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Gold gradient text utility */
+.gold-text {
+  background: linear-gradient(135deg, #d4af37 0%, #f5d76e 50%, #d4af37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glassmorphism card utility */
+.glass-card {
+  background: rgba(20, 20, 25, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Coin image shimmer effect */
+.shimmer-bg {
+  background: linear-gradient(
+    90deg,
+    #141419 0%,
+    #1a1a22 50%,
+    #141419 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s linear infinite;
+}
+
+/* Scan line animation for AI teaser */
+@keyframes scan {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(400%); }
+}
+
+.scan-line {
+  animation: scan 2s ease-in-out infinite;
 }

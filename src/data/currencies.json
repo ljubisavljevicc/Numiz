@@ -1,0 +1,808 @@
+[
+  {
+    "id": "morgan-dollar-1921",
+    "title": "Morgan Silver Dollar 1921",
+    "country": "United States",
+    "year": 1921,
+    "denomination": "1 Dollar",
+    "type": "coin",
+    "material": "Silver",
+    "description": "The Morgan Dollar is one of America's most beloved silver coins, struck from 1878 to 1921. The 1921 issue was the final year of production and has the highest mintage of all Morgan Dollars, making it highly accessible to collectors while still retaining iconic status.",
+    "obverse": "Liberty head in profile facing left, surrounded by 13 stars and the date",
+    "reverse": "Heraldic eagle with outstretched wings, holding arrows and olive branch",
+    "diameter": 38.1,
+    "weight": 26.73,
+    "mintage": 44690000,
+    "series": "Morgan Dollar Series",
+    "conditionValues": { "G": 32, "VG": 35, "F": 38, "VF": 42, "XF": 55, "UNC": 85 },
+    "rarity": "Common",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 28 }, { "year": 2019, "value": 30 }, { "year": 2020, "value": 35 },
+      { "year": 2021, "value": 45 }, { "year": 2022, "value": 50 }, { "year": 2023, "value": 48 },
+      { "year": 2024, "value": 50 }
+    ],
+    "mockListings": [
+      { "platform": "eBay", "seller": "silver_stacker_99", "condition": "VF", "price": 42, "currency": "USD", "type": "fixed" },
+      { "platform": "Heritage Auctions", "seller": "numismatic_experts", "condition": "XF", "price": 58, "currency": "USD", "type": "auction", "bids": 7, "endTime": "2d 14h" },
+      { "platform": "MA-Shops", "seller": "coindealerusa", "condition": "UNC", "price": 95, "currency": "USD", "type": "fixed" }
+    ],
+    "tags": ["silver", "usa", "eagle", "liberty", "classic", "20th-century"],
+    "image": "/images/placeholder-silver-coin.jpg"
+  },
+  {
+    "id": "maria-theresa-thaler-1780",
+    "title": "Maria Theresa Thaler 1780",
+    "country": "Austria",
+    "year": 1780,
+    "denomination": "1 Thaler",
+    "type": "coin",
+    "material": "Silver",
+    "description": "One of the world's most famous trade coins, the Maria Theresa Thaler has been struck continuously since 1780 and was used as a trading currency across the Middle East and Africa for centuries. All restrikes bear the 1780 date, making authenticity identification important.",
+    "obverse": "Portrait of Empress Maria Theresa facing right, wearing crown and mantle",
+    "reverse": "Double-headed crowned eagle with coat of arms",
+    "diameter": 39.5,
+    "weight": 28.07,
+    "mintage": null,
+    "series": "Habsburg Trade Coinage",
+    "conditionValues": { "VF": 15, "XF": 20, "UNC": 28 },
+    "rarity": "Common",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 14 }, { "year": 2019, "value": 15 }, { "year": 2020, "value": 17 },
+      { "year": 2021, "value": 20 }, { "year": 2022, "value": 22 }, { "year": 2023, "value": 20 },
+      { "year": 2024, "value": 22 }
+    ],
+    "mockListings": [
+      { "platform": "Delcampe", "seller": "wiener_munzen", "condition": "XF", "price": 19, "currency": "EUR", "type": "fixed" },
+      { "platform": "MA-Shops", "seller": "austrian_collector", "condition": "UNC", "price": 26, "currency": "EUR", "type": "fixed" }
+    ],
+    "tags": ["silver", "austria", "habsburg", "trade-coin", "18th-century", "empress"],
+    "image": "/images/placeholder-silver-coin.jpg"
+  },
+  {
+    "id": "yugoslavia-50-dinara-1938",
+    "title": "Kingdom of Yugoslavia 50 Dinara 1938",
+    "country": "Yugoslavia",
+    "year": 1938,
+    "denomination": "50 Dinara",
+    "type": "coin",
+    "material": "Silver",
+    "description": "Struck during the reign of King Petar II, this silver 50 Dinara is a rare pre-war Yugoslav coin. The coin features the young king's portrait on the obverse and was one of the last silver coins struck before WWII disrupted Yugoslav coinage.",
+    "obverse": "Young portrait of King Petar II facing right, PETAR II KRALJ JUGOSLAVIJE",
+    "reverse": "Royal coat of arms of Yugoslavia with crown above",
+    "diameter": 31.0,
+    "weight": 15.0,
+    "mintage": 2800000,
+    "series": "Kingdom of Yugoslavia",
+    "conditionValues": { "VG": 18, "F": 28, "VF": 55, "XF": 95, "UNC": 180 },
+    "rarity": "Uncommon",
+    "marketTrend": "rising",
+    "historicalData": [
+      { "year": 2018, "value": 35 }, { "year": 2019, "value": 42 }, { "year": 2020, "value": 48 },
+      { "year": 2021, "value": 60 }, { "year": 2022, "value": 75 }, { "year": 2023, "value": 80 },
+      { "year": 2024, "value": 88 }
+    ],
+    "mockListings": [
+      { "platform": "Delcampe", "seller": "balkan_numismatik", "condition": "VF", "price": 58, "currency": "EUR", "type": "fixed" },
+      { "platform": "eBay", "seller": "yugoslav_coins", "condition": "XF", "price": 105, "currency": "USD", "type": "auction", "bids": 3, "endTime": "5d 2h" },
+      { "platform": "MA-Shops", "seller": "eu_coin_dealer", "condition": "F", "price": 32, "currency": "EUR", "type": "fixed" }
+    ],
+    "tags": ["silver", "yugoslavia", "petar-ii", "pre-war", "balkans", "interwar"],
+    "image": "/images/placeholder-silver-coin.jpg"
+  },
+  {
+    "id": "yugoslavia-100-dinara-1971",
+    "title": "Yugoslavia 100 Dinara Commemorative 1971",
+    "country": "Yugoslavia",
+    "year": 1971,
+    "denomination": "100 Dinara",
+    "type": "coin",
+    "material": "Silver",
+    "description": "Issued to commemorate the 25th anniversary of the Federal People's Republic of Yugoslavia, this silver commemorative features the iconic partisan motif. A significant numismatic piece reflecting the socialist Yugoslavia era.",
+    "obverse": "Coat of arms of SFR Yugoslavia with flame and socialist symbols",
+    "reverse": "Stylized partisan fighter with torch, commemorative inscription",
+    "diameter": 34.0,
+    "weight": 13.0,
+    "mintage": 150000,
+    "series": "Yugoslav Commemoratives",
+    "conditionValues": { "VF": 22, "XF": 38, "UNC": 65 },
+    "rarity": "Uncommon",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 20 }, { "year": 2019, "value": 22 }, { "year": 2020, "value": 25 },
+      { "year": 2021, "value": 30 }, { "year": 2022, "value": 35 }, { "year": 2023, "value": 38 },
+      { "year": 2024, "value": 40 }
+    ],
+    "mockListings": [
+      { "platform": "Delcampe", "seller": "sfry_collector", "condition": "UNC", "price": 62, "currency": "EUR", "type": "fixed" },
+      { "platform": "eBay", "seller": "yugoslavia_numiz", "condition": "XF", "price": 42, "currency": "USD", "type": "fixed" }
+    ],
+    "tags": ["silver", "yugoslavia", "socialist", "commemorative", "balkans", "tito-era"],
+    "image": "/images/placeholder-silver-coin.jpg"
+  },
+  {
+    "id": "serbia-1-dinar-1904",
+    "title": "Kingdom of Serbia 1 Dinar 1904",
+    "country": "Serbia",
+    "year": 1904,
+    "denomination": "1 Dinar",
+    "type": "coin",
+    "material": "Silver",
+    "description": "Struck during the reign of King Petar I Karađorđević, this silver Dinar marks the Karađorđević dynasty's return to power in Serbia. An important historical coin representing the period just before the Balkan Wars.",
+    "obverse": "Portrait of King Petar I Karađorđević facing left",
+    "reverse": "Royal coat of arms of the Kingdom of Serbia, denomination below",
+    "diameter": 23.0,
+    "weight": 5.0,
+    "mintage": 3500000,
+    "series": "Kingdom of Serbia",
+    "conditionValues": { "F": 25, "VF": 45, "XF": 80, "UNC": 160 },
+    "rarity": "Rare",
+    "marketTrend": "rising",
+    "historicalData": [
+      { "year": 2018, "value": 30 }, { "year": 2019, "value": 38 }, { "year": 2020, "value": 42 },
+      { "year": 2021, "value": 55 }, { "year": 2022, "value": 65 }, { "year": 2023, "value": 72 },
+      { "year": 2024, "value": 80 }
+    ],
+    "mockListings": [
+      { "platform": "MA-Shops", "seller": "serbian_heritage_coins", "condition": "VF", "price": 48, "currency": "EUR", "type": "fixed" },
+      { "platform": "Delcampe", "seller": "balkan_collector", "condition": "F", "price": 28, "currency": "EUR", "type": "fixed" },
+      { "platform": "eBay", "seller": "rarecoin_eu", "condition": "XF", "price": 90, "currency": "USD", "type": "auction", "bids": 5, "endTime": "3d 8h" }
+    ],
+    "tags": ["silver", "serbia", "petar-i", "kingdom", "balkans", "pre-wwi"],
+    "image": "/images/placeholder-silver-coin.jpg"
+  },
+  {
+    "id": "yugoslavia-500-dinara-1941",
+    "title": "Yugoslavia 500 Dinara 1941",
+    "country": "Yugoslavia",
+    "year": 1941,
+    "denomination": "500 Dinara",
+    "type": "banknote",
+    "description": "Issued during the German occupation of Yugoslavia in 1941, this banknote is a rare survival piece from one of history's darkest periods. Overprinted wartime issues are especially sought by collectors of WWII occupation currency.",
+    "obverse": "Portrait of young King Petar II, with 'NARODNA BANKA KRALJEVINE JUGOSLAVIJE' inscription",
+    "reverse": "Allegorical figures representing agriculture and industry, denomination",
+    "mintage": null,
+    "series": "Kingdom of Yugoslavia WWII",
+    "conditionValues": { "G": 45, "VG": 75, "F": 130, "VF": 220, "XF": 350, "UNC": 550 },
+    "rarity": "Rare",
+    "marketTrend": "rising",
+    "historicalData": [
+      { "year": 2018, "value": 120 }, { "year": 2019, "value": 145 }, { "year": 2020, "value": 170 },
+      { "year": 2021, "value": 200 }, { "year": 2022, "value": 240 }, { "year": 2023, "value": 280 },
+      { "year": 2024, "value": 310 }
+    ],
+    "mockListings": [
+      { "platform": "Delcampe", "seller": "wwii_paper_money", "condition": "VF", "price": 225, "currency": "EUR", "type": "fixed" },
+      { "platform": "eBay", "seller": "occupation_currency", "condition": "F", "price": 140, "currency": "USD", "type": "fixed" },
+      { "platform": "Heritage Auctions", "seller": "heritage_world_notes", "condition": "UNC", "price": 580, "currency": "USD", "type": "auction", "bids": 12, "endTime": "7d 3h" }
+    ],
+    "tags": ["banknote", "yugoslavia", "wwii", "occupation", "petar-ii", "1940s", "rare"],
+    "image": "/images/placeholder-banknote.jpg"
+  },
+  {
+    "id": "yugoslavia-500-billion-1993",
+    "title": "Yugoslavia 500 Billion Dinara 1993",
+    "country": "Yugoslavia",
+    "year": 1993,
+    "denomination": "500,000,000,000 Dinara",
+    "type": "banknote",
+    "description": "Issued during the catastrophic Yugoslav hyperinflation of 1992-1994, which at its peak reached 313 million percent per month, this note represents one of the worst hyperinflationary episodes in history. An iconic piece of economic history.",
+    "obverse": "Portrait of Jovan Jovanović Zmaj, Serbian poet, with spiral geometric pattern",
+    "reverse": "Church of the Ascension in Kruševac, geometric border patterns",
+    "mintage": null,
+    "series": "Yugoslav Hyperinflation Series",
+    "conditionValues": { "VF": 8, "XF": 15, "UNC": 28 },
+    "rarity": "Very Rare",
+    "marketTrend": "rising",
+    "historicalData": [
+      { "year": 2018, "value": 10 }, { "year": 2019, "value": 12 }, { "year": 2020, "value": 14 },
+      { "year": 2021, "value": 18 }, { "year": 2022, "value": 22 }, { "year": 2023, "value": 25 },
+      { "year": 2024, "value": 28 }
+    ],
+    "mockListings": [
+      { "platform": "eBay", "seller": "hyperinflation_collector", "condition": "UNC", "price": 30, "currency": "USD", "type": "fixed" },
+      { "platform": "Delcampe", "seller": "ex_yu_banknotes", "condition": "XF", "price": 14, "currency": "EUR", "type": "fixed" },
+      { "platform": "MA-Shops", "seller": "world_paper_money", "condition": "VF", "price": 9, "currency": "EUR", "type": "fixed" }
+    ],
+    "tags": ["banknote", "yugoslavia", "hyperinflation", "1990s", "economic-history", "milosevic-era"],
+    "image": "/images/placeholder-banknote.jpg"
+  },
+  {
+    "id": "yugoslavia-100000-1985",
+    "title": "Yugoslavia 100,000 Dinara 1985",
+    "country": "Yugoslavia",
+    "year": 1985,
+    "denomination": "100,000 Dinara",
+    "type": "banknote",
+    "description": "As Yugoslavia's economic troubles deepened in the 1980s, ever-larger denomination notes were issued. The 100,000 Dinar note of 1985 represents the beginning of the monetary crisis that would culminate in the 1993 hyperinflation.",
+    "obverse": "Portrait of Đuro Đaković, prominent Yugoslav communist, stylized design",
+    "reverse": "Industrial scene representing Yugoslav socialism, denomination",
+    "mintage": null,
+    "series": "SFR Yugoslavia Late Series",
+    "conditionValues": { "VF": 12, "XF": 22, "UNC": 40 },
+    "rarity": "Uncommon",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 12 }, { "year": 2019, "value": 14 }, { "year": 2020, "value": 16 },
+      { "year": 2021, "value": 20 }, { "year": 2022, "value": 22 }, { "year": 2023, "value": 24 },
+      { "year": 2024, "value": 25 }
+    ],
+    "mockListings": [
+      { "platform": "Delcampe", "seller": "socialist_notes", "condition": "UNC", "price": 38, "currency": "EUR", "type": "fixed" },
+      { "platform": "eBay", "seller": "ex_yugoslavia", "condition": "XF", "price": 24, "currency": "USD", "type": "fixed" }
+    ],
+    "tags": ["banknote", "yugoslavia", "socialist", "economic-crisis", "1980s", "sfry"],
+    "image": "/images/placeholder-banknote.jpg"
+  },
+  {
+    "id": "kingdom-shs-100-dinara-1929",
+    "title": "Kingdom of Serbs, Croats and Slovenes 100 Dinara 1929",
+    "country": "Yugoslavia",
+    "year": 1929,
+    "denomination": "100 Dinara",
+    "type": "banknote",
+    "description": "Issued in the final year of the Kingdom of SHS before the country was renamed Yugoslavia, this banknote is a transitional piece of great historical significance. King Alexander's 1929 dictatorship proclamation is reflected in the regal imagery.",
+    "obverse": "Portrait of King Alexander I Karađorđević, NARODNA BANKA KRALJEVINE SHS",
+    "reverse": "Coat of arms of the Kingdom of SHS, ornate border design",
+    "mintage": null,
+    "series": "Kingdom of SHS",
+    "conditionValues": { "G": 30, "F": 65, "VF": 120, "XF": 200, "UNC": 350 },
+    "rarity": "Very Rare",
+    "marketTrend": "rising",
+    "historicalData": [
+      { "year": 2018, "value": 80 }, { "year": 2019, "value": 95 }, { "year": 2020, "value": 110 },
+      { "year": 2021, "value": 130 }, { "year": 2022, "value": 155 }, { "year": 2023, "value": 175 },
+      { "year": 2024, "value": 190 }
+    ],
+    "mockListings": [
+      { "platform": "Heritage Auctions", "seller": "balkan_paper_money", "condition": "VF", "price": 125, "currency": "USD", "type": "auction", "bids": 8, "endTime": "4d 6h" },
+      { "platform": "MA-Shops", "seller": "kingdom_notes", "condition": "F", "price": 68, "currency": "EUR", "type": "fixed" }
+    ],
+    "tags": ["banknote", "yugoslavia", "shs", "alexander-i", "interwar", "kingdom", "rare"],
+    "image": "/images/placeholder-banknote.jpg"
+  },
+  {
+    "id": "germany-1-million-mark-1923",
+    "title": "Weimar Germany 1 Million Mark 1923",
+    "country": "Germany",
+    "year": 1923,
+    "denomination": "1,000,000 Mark",
+    "type": "banknote",
+    "description": "The Weimar Republic's hyperinflation of 1923 produced some of the most iconic banknotes in history. At the peak, prices doubled every 3.7 days. The 1 Million Mark note became obsolete within weeks of issue.",
+    "obverse": "Simplified ornamental design, denomination in large numerals, Reichsbank seal",
+    "reverse": "Ornamental border, denomination in words, printing date",
+    "mintage": null,
+    "series": "Weimar Hyperinflation Series",
+    "conditionValues": { "VF": 12, "XF": 20, "UNC": 35 },
+    "rarity": "Uncommon",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 10 }, { "year": 2019, "value": 12 }, { "year": 2020, "value": 14 },
+      { "year": 2021, "value": 18 }, { "year": 2022, "value": 20 }, { "year": 2023, "value": 22 },
+      { "year": 2024, "value": 22 }
+    ],
+    "mockListings": [
+      { "platform": "Delcampe", "seller": "weimar_notes", "condition": "UNC", "price": 32, "currency": "EUR", "type": "fixed" },
+      { "platform": "eBay", "seller": "german_paper", "condition": "XF", "price": 22, "currency": "USD", "type": "fixed" }
+    ],
+    "tags": ["banknote", "germany", "hyperinflation", "weimar", "1920s", "economic-history"],
+    "image": "/images/placeholder-banknote.jpg"
+  },
+  {
+    "id": "germany-100-trillion-mark-1924",
+    "title": "Weimar Germany 100 Trillion Mark 1924",
+    "country": "Germany",
+    "year": 1924,
+    "denomination": "100,000,000,000,000 Mark",
+    "type": "banknote",
+    "description": "The pinnacle of Weimar Germany's hyperinflation, the 100 Trillion Mark note (100 Billionen Mark) was issued just before the currency reform that replaced the Papiermark with the Rentenmark. One of the most historically significant banknotes ever printed.",
+    "obverse": "Blue-toned design with Reichsbank eagle, enormous denomination numerals",
+    "reverse": "Decorative border design, denomination in words across center",
+    "mintage": null,
+    "series": "Weimar Hyperinflation Series",
+    "conditionValues": { "VF": 85, "XF": 145, "UNC": 280 },
+    "rarity": "Very Rare",
+    "marketTrend": "rising",
+    "historicalData": [
+      { "year": 2018, "value": 65 }, { "year": 2019, "value": 78 }, { "year": 2020, "value": 90 },
+      { "year": 2021, "value": 110 }, { "year": 2022, "value": 130 }, { "year": 2023, "value": 150 },
+      { "year": 2024, "value": 165 }
+    ],
+    "mockListings": [
+      { "platform": "Heritage Auctions", "seller": "weimar_paper_expert", "condition": "UNC", "price": 295, "currency": "USD", "type": "auction", "bids": 15, "endTime": "6d 12h" },
+      { "platform": "MA-Shops", "seller": "german_notgeld", "condition": "XF", "price": 148, "currency": "EUR", "type": "fixed" },
+      { "platform": "Delcampe", "seller": "hyperinflation_world", "condition": "VF", "price": 88, "currency": "EUR", "type": "fixed" }
+    ],
+    "tags": ["banknote", "germany", "hyperinflation", "weimar", "1920s", "economic-history", "rare"],
+    "image": "/images/placeholder-banknote.jpg"
+  },
+  {
+    "id": "zimbabwe-100-trillion-2009",
+    "title": "Zimbabwe 100 Trillion Dollars 2009",
+    "country": "Zimbabwe",
+    "year": 2009,
+    "denomination": "100,000,000,000,000 Dollars",
+    "type": "banknote",
+    "description": "The Reserve Bank of Zimbabwe's 100 Trillion Dollar note represents the absolute extreme of modern hyperinflation. Zimbabwe's peak inflation rate reached 79.6 billion percent per month in 2008. Now widely collected as a novelty piece and economic history artifact.",
+    "obverse": "Balancing Rocks of Matopos with 'Reserve Bank of Zimbabwe' header",
+    "reverse": "Kariba Dam hydroelectric facility, '100 TRILLION DOLLARS' denomination",
+    "mintage": null,
+    "series": "Zimbabwe Hyperinflation",
+    "conditionValues": { "VF": 8, "XF": 12, "UNC": 18 },
+    "rarity": "Common",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 8 }, { "year": 2019, "value": 10 }, { "year": 2020, "value": 11 },
+      { "year": 2021, "value": 14 }, { "year": 2022, "value": 16 }, { "year": 2023, "value": 18 },
+      { "year": 2024, "value": 18 }
+    ],
+    "mockListings": [
+      { "platform": "eBay", "seller": "novelty_notes", "condition": "UNC", "price": 19, "currency": "USD", "type": "fixed" },
+      { "platform": "Delcampe", "seller": "africa_currency", "condition": "XF", "price": 12, "currency": "EUR", "type": "fixed" }
+    ],
+    "tags": ["banknote", "zimbabwe", "hyperinflation", "africa", "novelty", "modern"],
+    "image": "/images/placeholder-banknote-2.jpg"
+  },
+  {
+    "id": "double-eagle-1924",
+    "title": "Saint-Gaudens Double Eagle $20 1924",
+    "country": "United States",
+    "year": 1924,
+    "denomination": "20 Dollars",
+    "type": "coin",
+    "material": "Gold",
+    "description": "Widely considered the most beautiful American coin ever minted, the Saint-Gaudens Double Eagle was designed by sculptor Augustus Saint-Gaudens at President Theodore Roosevelt's request. The 1924 Philadelphia issue is relatively common and a popular choice for gold coin collectors.",
+    "obverse": "Lady Liberty striding forward holding torch and olive branch, Capitol in background",
+    "reverse": "Flying eagle in the rays of the sun, 'TWENTY DOLLARS' denomination",
+    "diameter": 34.0,
+    "weight": 33.44,
+    "mintage": 4323500,
+    "series": "Saint-Gaudens Double Eagle",
+    "conditionValues": { "VF": 2100, "XF": 2200, "UNC": 2600 },
+    "rarity": "Uncommon",
+    "marketTrend": "rising",
+    "historicalData": [
+      { "year": 2018, "value": 1500 }, { "year": 2019, "value": 1700 }, { "year": 2020, "value": 2000 },
+      { "year": 2021, "value": 2100 }, { "year": 2022, "value": 2000 }, { "year": 2023, "value": 2200 },
+      { "year": 2024, "value": 2400 }
+    ],
+    "mockListings": [
+      { "platform": "Heritage Auctions", "seller": "us_gold_expert", "condition": "XF", "price": 2250, "currency": "USD", "type": "auction", "bids": 18, "endTime": "2d 6h" },
+      { "platform": "eBay", "seller": "gold_coin_vault", "condition": "VF", "price": 2150, "currency": "USD", "type": "fixed" },
+      { "platform": "MA-Shops", "seller": "american_numismatics", "condition": "UNC", "price": 2800, "currency": "USD", "type": "fixed" }
+    ],
+    "tags": ["gold", "usa", "saint-gaudens", "double-eagle", "20th-century", "investment", "beautiful"],
+    "image": "/images/placeholder-gold-coin.jpg"
+  },
+  {
+    "id": "liberty-head-nickel-1913",
+    "title": "Liberty Head Nickel 1913",
+    "country": "United States",
+    "year": 1913,
+    "denomination": "5 Cents",
+    "type": "coin",
+    "material": "Nickel",
+    "description": "Only five specimens are known to exist, making the 1913 Liberty Head Nickel one of the most valuable and sought-after coins in American numismatics. The coins were struck surreptitiously, likely by mint employee Samuel Brown. One specimen sold for over $4.5 million in 2018.",
+    "obverse": "Head of Liberty facing left, 13 stars, date 1913",
+    "reverse": "Roman numeral V within wreath, 'UNITED STATES OF AMERICA' and 'E PLURIBUS UNUM'",
+    "diameter": 21.2,
+    "weight": 5.0,
+    "mintage": 5,
+    "series": "Liberty Head Nickel",
+    "conditionValues": { "UNC": 4500000 },
+    "rarity": "Extremely Rare",
+    "marketTrend": "rising",
+    "historicalData": [
+      { "year": 2018, "value": 4500000 }, { "year": 2019, "value": 4600000 }, { "year": 2020, "value": 4400000 },
+      { "year": 2021, "value": 4700000 }, { "year": 2022, "value": 4800000 }, { "year": 2023, "value": 5000000 },
+      { "year": 2024, "value": 5200000 }
+    ],
+    "mockListings": [
+      { "platform": "Heritage Auctions", "seller": "rare_coins_intl", "condition": "UNC", "price": 5200000, "currency": "USD", "type": "auction", "bids": 42, "endTime": "14d 0h" }
+    ],
+    "tags": ["nickel", "usa", "liberty", "extremely-rare", "numismatic-treasure", "5-known"],
+    "image": "/images/placeholder-copper-coin.jpg"
+  },
+  {
+    "id": "churchill-crown-1965",
+    "title": "Churchill Crown 1965",
+    "country": "United Kingdom",
+    "year": 1965,
+    "denomination": "5 Shillings (Crown)",
+    "type": "coin",
+    "material": "Copper-Nickel",
+    "description": "Issued in memory of Sir Winston Churchill following his death in 1965, this crown was the first British coin to feature a non-royal portrait. Struck in huge numbers, it remains one of the most collected British commemorative coins and an accessible piece of 20th century history.",
+    "obverse": "Portrait of Winston Churchill facing right, WINSTON CHURCHILL inscription",
+    "reverse": "Portrait of Queen Elizabeth II with updated Arnold Machin effigy",
+    "diameter": 38.5,
+    "weight": 28.28,
+    "mintage": 19640000,
+    "series": "British Commemoratives",
+    "conditionValues": { "VF": 4, "XF": 6, "UNC": 12 },
+    "rarity": "Common",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 4 }, { "year": 2019, "value": 4 }, { "year": 2020, "value": 5 },
+      { "year": 2021, "value": 6 }, { "year": 2022, "value": 7 }, { "year": 2023, "value": 8 },
+      { "year": 2024, "value": 9 }
+    ],
+    "mockListings": [
+      { "platform": "Delcampe", "seller": "uk_crown_dealer", "condition": "UNC", "price": 11, "currency": "GBP", "type": "fixed" },
+      { "platform": "eBay", "seller": "british_coins", "condition": "XF", "price": 7, "currency": "GBP", "type": "fixed" }
+    ],
+    "tags": ["copper-nickel", "uk", "churchill", "commemorative", "1960s", "crown"],
+    "image": "/images/placeholder-copper-coin.jpg"
+  },
+  {
+    "id": "american-silver-eagle-1999",
+    "title": "American Silver Eagle 1999",
+    "country": "United States",
+    "year": 1999,
+    "denomination": "1 Dollar",
+    "type": "coin",
+    "material": "Silver",
+    "description": "The American Silver Eagle is the official silver bullion coin of the United States, struck in .999 fine silver. The 1999 issue has become one of the key dates in the series due to lower mintage compared to surrounding years, making it a collector favorite.",
+    "obverse": "Walking Liberty design by Adolph A. Weinman, originally used on the 1916 Walking Liberty Half Dollar",
+    "reverse": "Heraldic eagle with shield, stars above, by John Mercanti",
+    "diameter": 40.6,
+    "weight": 31.1,
+    "mintage": 7408640,
+    "series": "American Silver Eagle",
+    "conditionValues": { "XF": 38, "UNC": 55 },
+    "rarity": "Uncommon",
+    "marketTrend": "rising",
+    "historicalData": [
+      { "year": 2018, "value": 28 }, { "year": 2019, "value": 30 }, { "year": 2020, "value": 38 },
+      { "year": 2021, "value": 55 }, { "year": 2022, "value": 48 }, { "year": 2023, "value": 52 },
+      { "year": 2024, "value": 58 }
+    ],
+    "mockListings": [
+      { "platform": "eBay", "seller": "silver_bullion_king", "condition": "UNC", "price": 58, "currency": "USD", "type": "fixed" },
+      { "platform": "MA-Shops", "seller": "us_bullion_dealer", "condition": "UNC", "price": 55, "currency": "USD", "type": "fixed" }
+    ],
+    "tags": ["silver", "usa", "eagle", "bullion", "1990s", "investment", "walking-liberty"],
+    "image": "/images/placeholder-silver-coin.jpg"
+  },
+  {
+    "id": "euro-2-germany-2002",
+    "title": "€2 Germany — Brandenburg Gate 2002",
+    "country": "Germany",
+    "year": 2002,
+    "denomination": "2 Euro",
+    "type": "coin",
+    "material": "Bimetallic",
+    "description": "The German €2 coin features the iconic Brandenburg Gate in Berlin, symbolizing the reunification of Germany. As a first-year Euro issue, it has particular historical significance, marking Germany's transition from the Deutsche Mark to the common European currency.",
+    "obverse": "Brandenburg Gate, stylized design, 12 stars of Europe",
+    "reverse": "Common €2 reverse with denomination on relief map of Europe",
+    "diameter": 25.75,
+    "weight": 8.5,
+    "mintage": 330000000,
+    "series": "Euro Coinage",
+    "conditionValues": { "XF": 3, "UNC": 5 },
+    "rarity": "Common",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 3 }, { "year": 2019, "value": 3 }, { "year": 2020, "value": 3 },
+      { "year": 2021, "value": 4 }, { "year": 2022, "value": 4 }, { "year": 2023, "value": 4 },
+      { "year": 2024, "value": 5 }
+    ],
+    "mockListings": [
+      { "platform": "Delcampe", "seller": "euro_coins_shop", "condition": "UNC", "price": 5, "currency": "EUR", "type": "fixed" },
+      { "platform": "eBay", "seller": "german_euro", "condition": "XF", "price": 3, "currency": "EUR", "type": "fixed" }
+    ],
+    "tags": ["bimetallic", "germany", "euro", "european", "modern", "2000s", "brandenburg"],
+    "image": "/images/placeholder-copper-coin.jpg"
+  },
+  {
+    "id": "austria-1-kreuzer-1851",
+    "title": "Austrian Empire 1 Kreuzer 1851",
+    "country": "Austria",
+    "year": 1851,
+    "denomination": "1 Kreuzer",
+    "type": "coin",
+    "material": "Copper",
+    "description": "Struck under Emperor Franz Joseph I during the early years of his reign, this copper Kreuzer was a workhorse coin of the Habsburg Empire. These small copper coins circulated widely across the multi-ethnic empire and represent everyday commerce of the 19th century.",
+    "obverse": "Imperial double-headed eagle with Habsburg coat of arms",
+    "reverse": "Denomination '1 KREUZER' within wreath, date below",
+    "diameter": 25.0,
+    "weight": 6.7,
+    "mintage": null,
+    "series": "Habsburg Imperial Coinage",
+    "conditionValues": { "G": 5, "VG": 8, "F": 14, "VF": 25, "XF": 45 },
+    "rarity": "Common",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 8 }, { "year": 2019, "value": 9 }, { "year": 2020, "value": 10 },
+      { "year": 2021, "value": 12 }, { "year": 2022, "value": 13 }, { "year": 2023, "value": 15 },
+      { "year": 2024, "value": 15 }
+    ],
+    "mockListings": [
+      { "platform": "MA-Shops", "seller": "austrian_empire_coins", "condition": "VF", "price": 22, "currency": "EUR", "type": "fixed" },
+      { "platform": "Delcampe", "seller": "habsburg_collector", "condition": "F", "price": 12, "currency": "EUR", "type": "fixed" }
+    ],
+    "tags": ["copper", "austria", "habsburg", "franz-joseph", "19th-century", "empire"],
+    "image": "/images/placeholder-copper-coin.jpg"
+  },
+  {
+    "id": "yugoslavia-5-dinara-1974",
+    "title": "SFR Yugoslavia 5 Dinara 1974",
+    "country": "Yugoslavia",
+    "year": 1974,
+    "denomination": "5 Dinara",
+    "type": "coin",
+    "material": "Copper-Zinc",
+    "description": "Standard circulation coin from socialist Yugoslavia, featuring the state coat of arms. The 1974 issue coincided with the adoption of the new Yugoslav constitution under Tito, making it a historically significant ordinary circulation coin.",
+    "obverse": "Coat of arms of SFR Yugoslavia with five flames representing the five South Slavic nations",
+    "reverse": "Denomination 5 DINARA, year, and ornamental design",
+    "diameter": 25.0,
+    "weight": 5.93,
+    "mintage": null,
+    "series": "SFR Yugoslavia Regular Issue",
+    "conditionValues": { "VF": 2, "XF": 4, "UNC": 8 },
+    "rarity": "Common",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 2 }, { "year": 2019, "value": 2 }, { "year": 2020, "value": 3 },
+      { "year": 2021, "value": 3 }, { "year": 2022, "value": 4 }, { "year": 2023, "value": 4 },
+      { "year": 2024, "value": 5 }
+    ],
+    "mockListings": [
+      { "platform": "Delcampe", "seller": "sfry_coins", "condition": "UNC", "price": 7, "currency": "EUR", "type": "fixed" },
+      { "platform": "eBay", "seller": "balkan_numiz", "condition": "XF", "price": 5, "currency": "USD", "type": "fixed" }
+    ],
+    "tags": ["copper-zinc", "yugoslavia", "tito", "socialist", "1970s", "balkans"],
+    "image": "/images/placeholder-copper-coin.jpg"
+  },
+  {
+    "id": "yugoslavia-50-para-1968",
+    "title": "SFR Yugoslavia 50 Para 1968",
+    "country": "Yugoslavia",
+    "year": 1968,
+    "denomination": "50 Para",
+    "type": "coin",
+    "material": "Brass",
+    "description": "A small denomination coin from the Tito era, the 50 Para represents everyday commerce in socialist Yugoslavia. The 1968 issue is notable for coinciding with the Yugoslav student protests — 'The Yugoslav '68' — adding historical context beyond its numismatic value.",
+    "obverse": "Coat of arms of SFR Yugoslavia",
+    "reverse": "Denomination '50 PARA', date 1968",
+    "diameter": 19.0,
+    "weight": 3.0,
+    "mintage": null,
+    "series": "SFR Yugoslavia Regular Issue",
+    "conditionValues": { "VF": 1, "XF": 2, "UNC": 5 },
+    "rarity": "Common",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 1 }, { "year": 2019, "value": 1 }, { "year": 2020, "value": 2 },
+      { "year": 2021, "value": 2 }, { "year": 2022, "value": 3 }, { "year": 2023, "value": 3 },
+      { "year": 2024, "value": 4 }
+    ],
+    "mockListings": [
+      { "platform": "Delcampe", "seller": "sfry_para", "condition": "UNC", "price": 5, "currency": "EUR", "type": "fixed" }
+    ],
+    "tags": ["brass", "yugoslavia", "para", "socialist", "1960s", "tito"],
+    "image": "/images/placeholder-copper-coin.jpg"
+  },
+  {
+    "id": "serbia-5-para-1912",
+    "title": "Kingdom of Serbia 5 Para 1912",
+    "country": "Serbia",
+    "year": 1912,
+    "denomination": "5 Para",
+    "type": "coin",
+    "material": "Bronze",
+    "description": "Struck just months before the First Balkan War (1912-1913) in which Serbia nearly doubled its territory, this bronze Para is a direct witness to a pivotal moment in Serbian and Balkan history. Small denomination coins of this era rarely survive in good condition.",
+    "obverse": "Coat of arms of the Kingdom of Serbia with crowned eagle",
+    "reverse": "Denomination '5 PARA' within wreath, year 1912",
+    "diameter": 20.0,
+    "weight": 4.5,
+    "mintage": 5000000,
+    "series": "Kingdom of Serbia",
+    "conditionValues": { "G": 4, "VG": 8, "F": 15, "VF": 30, "XF": 55 },
+    "rarity": "Uncommon",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 12 }, { "year": 2019, "value": 14 }, { "year": 2020, "value": 16 },
+      { "year": 2021, "value": 20 }, { "year": 2022, "value": 22 }, { "year": 2023, "value": 25 },
+      { "year": 2024, "value": 27 }
+    ],
+    "mockListings": [
+      { "platform": "MA-Shops", "seller": "balkan_bronze", "condition": "VF", "price": 28, "currency": "EUR", "type": "fixed" },
+      { "platform": "Delcampe", "seller": "serbian_old_coins", "condition": "F", "price": 14, "currency": "EUR", "type": "fixed" }
+    ],
+    "tags": ["bronze", "serbia", "kingdom", "pre-wwi", "balkans", "balkan-wars"],
+    "image": "/images/placeholder-copper-coin.jpg"
+  },
+  {
+    "id": "kingdom-yugoslavia-10-dinara-1936",
+    "title": "Kingdom of Yugoslavia 10 Dinara 1936",
+    "country": "Yugoslavia",
+    "year": 1936,
+    "denomination": "10 Dinara",
+    "type": "coin",
+    "material": "Nickel",
+    "description": "Issued during the regency of Prince Paul following King Alexander's assassination in 1934, this nickel 10 Dinara carries King Petar II's portrait as a boy. The coin represents the troubled interwar period in Yugoslav history.",
+    "obverse": "Young portrait of King Petar II as a child, facing left",
+    "reverse": "Crown above royal coat of arms, '10 DINARA' denomination",
+    "diameter": 23.0,
+    "weight": 7.0,
+    "mintage": 20000000,
+    "series": "Kingdom of Yugoslavia",
+    "conditionValues": { "VF": 8, "XF": 18, "UNC": 38 },
+    "rarity": "Common",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 6 }, { "year": 2019, "value": 7 }, { "year": 2020, "value": 8 },
+      { "year": 2021, "value": 10 }, { "year": 2022, "value": 12 }, { "year": 2023, "value": 14 },
+      { "year": 2024, "value": 15 }
+    ],
+    "mockListings": [
+      { "platform": "Delcampe", "seller": "kingdom_yug_coins", "condition": "UNC", "price": 35, "currency": "EUR", "type": "fixed" },
+      { "platform": "eBay", "seller": "interwar_coins", "condition": "VF", "price": 10, "currency": "USD", "type": "fixed" }
+    ],
+    "tags": ["nickel", "yugoslavia", "petar-ii", "interwar", "balkans", "kingdom", "1930s"],
+    "image": "/images/placeholder-copper-coin.jpg"
+  },
+  {
+    "id": "fnrj-1000-dinara-1945",
+    "title": "FNRJ 1000 Dinara 1945",
+    "country": "Yugoslavia",
+    "year": 1945,
+    "denomination": "1,000 Dinara",
+    "type": "banknote",
+    "description": "One of the first banknotes issued by the newly established Federal People's Republic of Yugoslavia (FNRJ) following WWII liberation, this note marks the beginning of communist Yugoslavia. It replaced the wartime currency and represented the new socialist monetary order.",
+    "obverse": "Portrait of a Yugoslav partisan soldier, FNRJ inscription",
+    "reverse": "Factory industrial scene with NARODNA BANKA inscription",
+    "mintage": null,
+    "series": "FNRJ First Issue",
+    "conditionValues": { "F": 35, "VF": 65, "XF": 110, "UNC": 185 },
+    "rarity": "Uncommon",
+    "marketTrend": "rising",
+    "historicalData": [
+      { "year": 2018, "value": 40 }, { "year": 2019, "value": 48 }, { "year": 2020, "value": 55 },
+      { "year": 2021, "value": 65 }, { "year": 2022, "value": 75 }, { "year": 2023, "value": 82 },
+      { "year": 2024, "value": 88 }
+    ],
+    "mockListings": [
+      { "platform": "Heritage Auctions", "seller": "communist_paper_money", "condition": "VF", "price": 68, "currency": "USD", "type": "fixed" },
+      { "platform": "Delcampe", "seller": "fnrj_notes", "condition": "XF", "price": 115, "currency": "EUR", "type": "fixed" }
+    ],
+    "tags": ["banknote", "yugoslavia", "fnrj", "post-wwii", "communist", "1945", "tito"],
+    "image": "/images/placeholder-banknote-2.jpg"
+  },
+  {
+    "id": "kingdom-yugoslavia-1000-dinara-1936",
+    "title": "Kingdom of Yugoslavia 1000 Dinara 1936",
+    "country": "Yugoslavia",
+    "year": 1936,
+    "denomination": "1,000 Dinara",
+    "type": "banknote",
+    "description": "The highest denomination regularly issued banknote of the Kingdom of Yugoslavia in the 1930s. Featuring King Petar II in his youth, this large-format note is a pinnacle piece of Yugoslav numismatics. Very few examples survive in collectible condition.",
+    "obverse": "Portrait of young King Petar II, ornate frame, Narodna Banka",
+    "reverse": "Allegorical scene with Serbian maiden and rural Balkan scenery",
+    "mintage": null,
+    "series": "Kingdom of Yugoslavia",
+    "conditionValues": { "G": 55, "F": 120, "VF": 250, "XF": 420, "UNC": 700 },
+    "rarity": "Very Rare",
+    "marketTrend": "rising",
+    "historicalData": [
+      { "year": 2018, "value": 150 }, { "year": 2019, "value": 180 }, { "year": 2020, "value": 210 },
+      { "year": 2021, "value": 260 }, { "year": 2022, "value": 300 }, { "year": 2023, "value": 340 },
+      { "year": 2024, "value": 375 }
+    ],
+    "mockListings": [
+      { "platform": "Heritage Auctions", "seller": "yugoslav_rarities", "condition": "VF", "price": 265, "currency": "USD", "type": "auction", "bids": 9, "endTime": "3d 0h" },
+      { "platform": "MA-Shops", "seller": "kingdom_paper", "condition": "F", "price": 128, "currency": "EUR", "type": "fixed" }
+    ],
+    "tags": ["banknote", "yugoslavia", "kingdom", "petar-ii", "1930s", "high-denomination", "rare"],
+    "image": "/images/placeholder-banknote.jpg"
+  },
+  {
+    "id": "usa-2-dollar-star-1963",
+    "title": "USA $2 Star Note 1963",
+    "country": "United States",
+    "year": 1963,
+    "denomination": "2 Dollars",
+    "type": "banknote",
+    "description": "The $2 bill is one of the most misunderstood American banknotes — many believe it to be rare, though most circulated examples are common. The 1963 series Star Notes (replacement notes) are genuinely scarce and command strong premiums among Federal Reserve Note collectors.",
+    "obverse": "Portrait of Thomas Jefferson, 'THE UNITED STATES OF AMERICA' header",
+    "reverse": "Monticello, Jefferson's Virginia estate, ornate green design",
+    "mintage": null,
+    "series": "Federal Reserve Notes",
+    "conditionValues": { "VF": 8, "XF": 15, "UNC": 35 },
+    "rarity": "Uncommon",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 12 }, { "year": 2019, "value": 14 }, { "year": 2020, "value": 16 },
+      { "year": 2021, "value": 22 }, { "year": 2022, "value": 25 }, { "year": 2023, "value": 28 },
+      { "year": 2024, "value": 32 }
+    ],
+    "mockListings": [
+      { "platform": "eBay", "seller": "star_note_collector", "condition": "UNC", "price": 38, "currency": "USD", "type": "fixed" },
+      { "platform": "Heritage Auctions", "seller": "frn_expert", "condition": "XF", "price": 18, "currency": "USD", "type": "fixed" }
+    ],
+    "tags": ["banknote", "usa", "star-note", "jefferson", "federal-reserve", "1960s"],
+    "image": "/images/placeholder-banknote-2.jpg"
+  },
+  {
+    "id": "usa-1-dollar-silver-cert-1935",
+    "title": "USA $1 Silver Certificate 1935",
+    "country": "United States",
+    "year": 1935,
+    "denomination": "1 Dollar",
+    "type": "banknote",
+    "description": "Silver Certificates were U.S. currency redeemable in silver from the government. The 1935 series was produced in enormous quantities and is very common in circulated grades, but pristine UNC examples with original crispness are increasingly difficult to find.",
+    "obverse": "Portrait of George Washington, SILVER CERTIFICATE header in blue ink",
+    "reverse": "Ornate design with ONE denomination, green Treasury seal",
+    "mintage": null,
+    "series": "Silver Certificates",
+    "conditionValues": { "VF": 5, "XF": 10, "UNC": 25 },
+    "rarity": "Common",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 5 }, { "year": 2019, "value": 5 }, { "year": 2020, "value": 6 },
+      { "year": 2021, "value": 8 }, { "year": 2022, "value": 9 }, { "year": 2023, "value": 10 },
+      { "year": 2024, "value": 11 }
+    ],
+    "mockListings": [
+      { "platform": "eBay", "seller": "silver_cert_usa", "condition": "UNC", "price": 28, "currency": "USD", "type": "fixed" },
+      { "platform": "Delcampe", "seller": "us_paper_money", "condition": "XF", "price": 10, "currency": "USD", "type": "fixed" }
+    ],
+    "tags": ["banknote", "usa", "silver-certificate", "washington", "1930s", "great-depression"],
+    "image": "/images/placeholder-banknote-2.jpg"
+  },
+  {
+    "id": "france-100-francs-1960",
+    "title": "France 100 Nouveaux Francs 1960",
+    "country": "France",
+    "year": 1960,
+    "denomination": "100 Nouveaux Francs",
+    "type": "banknote",
+    "description": "Issued during de Gaulle's redenomination of 1960, which replaced 100 old Francs with 1 Nouveau Franc, this transitional note explicitly marked as 'Nouveaux Francs' represents a fascinating moment in French monetary history and economic policy.",
+    "obverse": "Portrait of Napoleon Bonaparte, ornate architectural border",
+    "reverse": "Classic French design with Marianne figure, Banque de France seal",
+    "mintage": null,
+    "series": "Nouveaux Francs Transitional",
+    "conditionValues": { "VF": 15, "XF": 28, "UNC": 55 },
+    "rarity": "Uncommon",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 12 }, { "year": 2019, "value": 14 }, { "year": 2020, "value": 16 },
+      { "year": 2021, "value": 20 }, { "year": 2022, "value": 22 }, { "year": 2023, "value": 25 },
+      { "year": 2024, "value": 26 }
+    ],
+    "mockListings": [
+      { "platform": "Delcampe", "seller": "french_banknotes", "condition": "XF", "price": 28, "currency": "EUR", "type": "fixed" },
+      { "platform": "MA-Shops", "seller": "france_paper", "condition": "VF", "price": 16, "currency": "EUR", "type": "fixed" }
+    ],
+    "tags": ["banknote", "france", "napoleon", "de-gaulle", "1960s", "redenomination"],
+    "image": "/images/placeholder-banknote-2.jpg"
+  },
+  {
+    "id": "kingdom-shs-1-dinar-1920",
+    "title": "Kingdom of SHS 1 Dinar 1920",
+    "country": "Yugoslavia",
+    "year": 1920,
+    "denomination": "1 Dinar",
+    "type": "banknote",
+    "description": "Among the earliest banknotes of the newly formed Kingdom of Serbs, Croats and Slovenes, established in 1918. This small denomination note circulated widely in the early 1920s and witnesses the birth of the first Yugoslav state.",
+    "obverse": "Allegorical female figure representing unity, KRALJEVINA SHS inscription",
+    "reverse": "Ornamental design with denomination, printing date",
+    "mintage": null,
+    "series": "Kingdom of SHS",
+    "conditionValues": { "G": 6, "F": 15, "VF": 30, "XF": 55, "UNC": 95 },
+    "rarity": "Uncommon",
+    "marketTrend": "stable",
+    "historicalData": [
+      { "year": 2018, "value": 15 }, { "year": 2019, "value": 18 }, { "year": 2020, "value": 20 },
+      { "year": 2021, "value": 24 }, { "year": 2022, "value": 28 }, { "year": 2023, "value": 30 },
+      { "year": 2024, "value": 32 }
+    ],
+    "mockListings": [
+      { "platform": "Delcampe", "seller": "kingdom_shs_paper", "condition": "VF", "price": 28, "currency": "EUR", "type": "fixed" },
+      { "platform": "eBay", "seller": "early_yugoslav", "condition": "F", "price": 16, "currency": "USD", "type": "fixed" }
+    ],
+    "tags": ["banknote", "yugoslavia", "shs", "kingdom", "1920s", "post-wwi"],
+    "image": "/images/placeholder-banknote.jpg"
+  }
+]
