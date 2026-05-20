@@ -1,4 +1,7 @@
-import type { ConditionGrade, RarityLevel, MarketTrend } from "@/types";
+import type { ConditionGrade } from "@/types";
+
+type RarityLevel = "Common" | "Uncommon" | "Rare" | "Very Rare" | "Extremely Rare";
+type MarketTrend = "rising" | "stable" | "falling";
 
 export const RARITY_CONFIG: Record<RarityLevel, {
   color: string;

@@ -1,15 +1,15 @@
 import { cn } from "@/lib/utils";
 import { RARITY_CONFIG } from "@/lib/constants";
-import type { RarityLevel } from "@/types";
+type RarityLevel = "Common" | "Uncommon" | "Rare" | "Very Rare" | "Extremely Rare";
 
 interface RarityBadgeProps {
-  rarity: RarityLevel;
+  rarity: string;
   size?: "sm" | "md";
   className?: string;
 }
 
 export function RarityBadge({ rarity, size = "sm", className }: RarityBadgeProps) {
-  const config = RARITY_CONFIG[rarity];
+  const config = RARITY_CONFIG[rarity as RarityLevel] ?? RARITY_CONFIG["Common"];
   const isExtreme = rarity === "Extremely Rare";
 
   return (

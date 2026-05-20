@@ -3,110 +3,109 @@
 import { useMemo } from "react";
 import { useLocalStorage } from "./useLocalStorage";
 import type { CollectionEntry, CollectionStats, ConditionGrade } from "@/types";
-import currenciesData from "@/data/currencies.json";
-import type { Currency } from "@/types";
+import type { NumistaTypeDetail } from "@/types/numista";
 
-const currencies = currenciesData as Currency[];
+function makeSnapshot(detail: NumistaTypeDetail) {
+  const yr = detail.min_year && detail.max_year
+    ? detail.min_year === detail.max_year ? String(detail.min_year) : `${detail.min_year}–${detail.max_year}`
+    : detail.min_year ? String(detail.min_year) : undefined;
+  return {
+    title: detail.title,
+    issuer: detail.issuer.name,
+    category: detail.category,
+    thumbnail: detail.obverse?.thumbnail,
+    yearRange: yr,
+  };
+}
 
 export function useCollection() {
-  const [collection, setCollection] = useLocalStorage<CollectionEntry[]>(
-    "numiz_collection",
-    []
-  );
+  const [rawCollection, setCollection] = useLocalStorage<CollectionEntry[]>("numiz_collection", []);
+  // Filter out stale entries that predate the Numista migration (missing numistaId or snapshot)
+  const collection = rawCollection.filter((e) => e.numistaId != null && e.snapshot != null);
 
   const addToCollection = (
-    entry: Omit<CollectionEntry, "id" | "addedAt">
+    detail: NumistaTypeDetail,
+    opts: {
+      condition: ConditionGrade;
+      quantity: number;
+      purchasePrice?: number;
+      purchaseDate?: string;
+      notes?: string;
+      acquiredFrom?: string;
+    }
   ) => {
-    const newEntry: CollectionEntry = {
-      ...entry,
+    const entry: CollectionEntry = {
       id: crypto.randomUUID(),
+      numistaId: detail.id,
+      condition: opts.condition,
+      quantity: opts.quantity,
+      purchasePrice: opts.purchasePrice,
+      purchaseDate: opts.purchaseDate,
+      notes: opts.notes,
+      acquiredFrom: opts.acquiredFrom,
       addedAt: new Date().toISOString(),
+      snapshot: makeSnapshot(detail),
     };
-    setCollection((prev) => [...prev, newEntry]);
-    return newEntry;
+    setCollection((prev) => [...prev, entry]);
+    return entry;
   };
 
-  const removeFromCollection = (id: string) => {
-    setCollection((prev) => prev.filter((e) => e.id !== id));
+  const removeFromCollection = (entryId: string) => {
+    setCollection((prev) => prev.filter((e) => e.id !== entryId));
   };
 
-  const updateEntry = (id: string, updates: Partial<CollectionEntry>) => {
-    setCollection((prev) =>
-      prev.map((e) => (e.id === id ? { ...e, ...updates } : e))
-    );
+  const updateEntry = (entryId: string, updates: Partial<CollectionEntry>) => {
+    setCollection((prev) => prev.map((e) => e.id === entryId ? { ...e, ...updates } : e));
   };
 
-  const isInCollection = (currencyId: string): boolean => {
-    return collection.some((e) => e.currencyId === currencyId);
-  };
+  const isInCollection = (numistaId: number) =>
+    collection.some((e) => e.numistaId === numistaId);
 
-  const getEntry = (currencyId: string): CollectionEntry | undefined => {
-    return collection.find((e) => e.currencyId === currencyId);
-  };
+  const getEntry = (numistaId: number) =>
+    collection.find((e) => e.numistaId === numistaId);
 
-  const getEntryById = (id: string): CollectionEntry | undefined => {
-    return collection.find((e) => e.id === id);
-  };
+  const getEntryById = (entryId: string) =>
+    collection.find((e) => e.id === entryId);
 
-  const stats = useMemo((): CollectionStats => {
-    const totalItems = collection.length;
-    const totalQuantity = collection.reduce((sum, e) => sum + e.quantity, 0);
-
-    let estimatedValue = 0;
+  const stats = useMemo<CollectionStats>(() => {
     const countryBreakdown: Record<string, number> = {};
-    const rarityBreakdown: Partial<Record<string, number>> = {};
-    let coinsCount = 0;
-    let banknotesCount = 0;
-    let mostValuableEntry: CollectionStats["mostValuableEntry"] = undefined;
-    let maxValue = 0;
+    const categoryBreakdown = { coin: 0, banknote: 0, other: 0 };
+    let totalQuantity = 0;
+    let acquisitionCost = 0;
 
     for (const entry of collection) {
-      const currency = currencies.find((c) => c.id === entry.currencyId);
-      if (!currency) continue;
+      const qty = entry.quantity ?? 1;
+      totalQuantity += qty;
+      if (entry.purchasePrice) acquisitionCost += entry.purchasePrice * qty;
 
-      const value =
-        (currency.conditionValues[entry.condition as ConditionGrade] ?? 0) *
-        entry.quantity;
-      estimatedValue += value;
+      const issuer = entry.snapshot?.issuer ?? "Unknown";
+      countryBreakdown[issuer] = (countryBreakdown[issuer] ?? 0) + qty;
 
-      if (value > maxValue) {
-        maxValue = value;
-        mostValuableEntry = { entry, currency, value };
-      }
-
-      countryBreakdown[currency.country] =
-        (countryBreakdown[currency.country] ?? 0) + 1;
-      rarityBreakdown[currency.rarity] =
-        ((rarityBreakdown[currency.rarity] as number) ?? 0) + 1;
-
-      if (currency.type === "coin") coinsCount++;
-      else banknotesCount++;
+      const cat = (entry.snapshot?.category ?? "other") as keyof typeof categoryBreakdown;
+      if (cat in categoryBreakdown) categoryBreakdown[cat] += qty;
+      else categoryBreakdown.other += qty;
     }
 
-    const topCountry =
-      Object.entries(countryBreakdown).sort(([, a], [, b]) => b - a)[0]?.[0] ??
-      "";
+    const topEntry = Object.entries(countryBreakdown).sort(([, a], [, b]) => b - a)[0];
 
     return {
-      totalItems,
+      totalItems: collection.length,
       totalQuantity,
-      estimatedValue,
-      topCountry,
-      rarityBreakdown,
+      acquisitionCost,
       countryBreakdown,
-      typeBreakdown: { coins: coinsCount, banknotes: banknotesCount },
-      mostValuableEntry,
+      categoryBreakdown,
+      topCountry: topEntry?.[0],
     };
   }, [collection]);
 
   return {
     collection,
+    stats,
     addToCollection,
     removeFromCollection,
     updateEntry,
     isInCollection,
     getEntry,
     getEntryById,
-    stats,
   };
 }

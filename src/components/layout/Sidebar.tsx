@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
 import {
   Home,
   Search,
@@ -27,6 +28,8 @@ const iconMap = {
 export function Sidebar() {
   const pathname = usePathname();
   const { stats } = useCollection();
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
 
   return (
     <aside
@@ -78,8 +81,8 @@ export function Sidebar() {
         })}
       </nav>
 
-      {/* Collection summary */}
-      {stats.totalItems > 0 && (
+      {/* Collection summary — only after mount to avoid SSR/client mismatch */}
+      {mounted && stats.totalItems > 0 && (
         <div
           className="mx-3 mb-3 rounded-xl p-4"
           style={{ background: "#141419", border: "1px solid #1e1e2a" }}
@@ -97,15 +100,14 @@ export function Sidebar() {
                 {stats.totalItems}
               </span>
             </div>
-            <div className="flex items-center justify-between">
-              <span className="text-xs text-[#8888a0]">Est. Value</span>
-              <span
-                className="text-xs font-semibold tabular-nums"
-                style={{ color: "#d4af37" }}
-              >
-                {formatValueCompact(stats.estimatedValue)}
-              </span>
-            </div>
+            {stats.acquisitionCost > 0 && (
+              <div className="flex items-center justify-between">
+                <span className="text-xs text-[#8888a0]">Spent</span>
+                <span className="text-xs font-semibold tabular-nums" style={{ color: "#d4af37" }}>
+                  {formatValueCompact(stats.acquisitionCost)}
+                </span>
+              </div>
+            )}
             {stats.topCountry && (
               <div className="flex items-center justify-between">
                 <span className="text-xs text-[#8888a0]">Top Country</span>
