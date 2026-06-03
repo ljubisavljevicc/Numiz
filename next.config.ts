@@ -8,7 +8,13 @@ const nextConfig: NextConfig = {
         hostname: "en.numista.com",
         pathname: "/**",
       },
+      {
+        protocol: "https",
+        hostname: "**.numista.com",
+        pathname: "/**",
+      },
     ],
+    unoptimized: true,
   },
 };
 
